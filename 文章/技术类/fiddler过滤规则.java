@@ -162,6 +162,7 @@ class Handlers
         // }
         if (!String.IsNullOrEmpty(oSession["x-ProcessInfo"])) {
 //         过滤主机的请求   只展示被中转的流量，方便判断仅通过 其他设备发起的流量
+//  致谢 ：https://blog.csdn.net/djzhao627/article/details/102762378
             oSession["ui-hide"] = "localprocess"; 
         }
 
